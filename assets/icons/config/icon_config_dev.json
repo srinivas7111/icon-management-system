@@ -1,0 +1,36 @@
+{
+  "version": "dev-1.0.0",
+  "sizes": {
+    "test": 8,
+    "tiny": 12,
+    "small": 16,
+    "medium": 24,
+    "large": 32,
+    "extraLarge": 48,
+    "debug": 100
+  },
+  "colors": {
+    "debug": "FF0000",
+    "test": "00FF00",
+    "primary": "2196F3",
+    "secondary": "757575"
+  },
+  "settings": {
+    "defaultSize": "debug",
+    "defaultColor": "debug",
+    "enableAnimations": true,
+    "debugMode": true,
+    "showIconNames": true
+  },
+  "icons": [
+    {
+      "name": "debug",
+      "path": "M9,3V4H4V6H5V19A2,2 0 0,0 7,21H17A2,2 0 0,0 19,19V6H20V4H15V3H9M7,6H17V19H7V6M9,8V17H11V8H9M13,8V17H15V8H13Z",
+      "viewBox": "0 0 24 24",
+      "metadata": {
+        "category": "debug",
+        "description": "Debug/Testing icon"
+      }
+    }
+  ]
+}

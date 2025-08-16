@@ -1,0 +1,24 @@
+{
+  "theme": "dark",
+  "version": "1.0.0",
+  "inheritsFrom": "../icon_config.json",
+  "overrides": {
+    "colors": {
+      "primary": "BB86FC",
+      "secondary": "03DAC6",
+      "background": "121212",
+      "text": "FFFFFF"
+    },
+    "icons": [
+      {
+        "name": "moon",
+        "path": "M12,2A9.91,9.91 0 0,0 9.5,2.18A10,10 0 0,1 9.5,21.82A9.91,9.91 0 0,0 12,22A10,10 0 0,0 12,2Z",
+        "viewBox": "0 0 24 24",
+        "metadata": {
+          "category": "weather",
+          "themeSpecific": true
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "theme": "light",
+  "version": "1.0.0",
+  "inheritsFrom": "../icon_config.json",
+  "overrides": {
+    "colors": {
+      "primary": "2196F3",
+      "secondary": "757575",
+      "background": "FFFFFF",
+      "text": "212121"
+    },
+    "icons": [
+      {
+        "name": "sun",
+        "path": "M12,18A6,6 0 0,1 6,12A6,6 0 0,1 12,6A6,6 0 0,1 18,12A6,6 0 0,1 12,18M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2Z",
+        "viewBox": "0 0 24 24",
+        "metadata": {
+          "category": "weather",
+          "themeSpecific": true
+        }
+      }
+    ]
+  }
+}

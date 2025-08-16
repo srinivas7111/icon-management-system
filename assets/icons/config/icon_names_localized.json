@@ -1,0 +1,29 @@
+{
+  "version": "1.0.0",
+  "localizations": {
+    "en": {
+      "home": "home",
+      "user": "user",
+      "settings": "settings",
+      "search": "search"
+    },
+    "es": {
+      "home": "casa",
+      "user": "usuario",
+      "settings": "configuración",
+      "search": "buscar"
+    },
+    "fr": {
+      "home": "accueil",
+      "user": "utilisateur",
+      "settings": "paramètres",
+      "search": "recherche"
+    },
+    "de": {
+      "home": "zuhause",
+      "user": "benutzer",
+      "settings": "einstellungen",
+      "search": "suche"
+    }
+  }
+}
